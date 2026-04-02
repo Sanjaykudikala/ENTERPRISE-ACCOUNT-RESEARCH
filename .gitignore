@@ -1,0 +1,28 @@
+# Environment variables
+.env
+**/.env
+.venv
+env/
+venv/
+ENV/
+
+# Python
+__pycache__/
+**/__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# IDE
+.vscode/
+.idea/
+
+# Data and Outputs
+output.xlsx
+~$output.xlsx
+*.xlsx
+*.csv
+*.json
+
+# Playwright
+test-results/
